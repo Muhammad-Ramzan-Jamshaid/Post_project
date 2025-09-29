@@ -1,7 +1,7 @@
 @extends('includes.main')
 @section('content')
     {!! $title !!}
-    <a href="{{ route('post.create') }}" class="btn btn-outline-success"> Create Post</a>
+    <a href="{{ route('posts.create') }}" class="btn btn-outline-success"> Create Post</a>
     <table class="table mt-5">
         <thead>
         <tr>
@@ -22,9 +22,9 @@
             <td><img src="{{ asset($record->image_path) }}" alt="" width="100px" height="100px"></td>
             <td>{{ $record->tags }}</td>
             <td>
-                <a href="{{ route('post.view', $record->id) }}" class="btn btn-outline-warning"> View </a>
-                <a href="{{ route('post.edit', $record->id) }}" class="btn btn-outline-success"> Edit </a>
-                <a href="{{ route('post.delete', $record->id) }}" class="btn btn-outline-danger"> Delete </a>
+                <a href="{{ route('posts.view', $record->id) }}" class="btn btn-outline-warning"> View </a>
+                <a href="{{ route('posts.edit', $record->id) }}" class="btn btn-outline-success"> Edit </a>
+                <a href="{{ route('posts.delete', $record->id) }}" class="btn btn-outline-danger"> Delete </a>
             </td>
         </tr>
         @endforeach

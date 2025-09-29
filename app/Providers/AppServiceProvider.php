@@ -20,7 +20,7 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->app->bind(StudentRepositoryInterface::class, StudentRepository::class);
         $this->app->bind(CollageRepositoryInterface::class, CollageRepository::class);
-        $this->app->bind(PostRespositoryInterface::class, PostRepository::class);
+        $this->app->bind(PostRespositoryInterface::class,   PostRepository::class);
     }
 
     /**

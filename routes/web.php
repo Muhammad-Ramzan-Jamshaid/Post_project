@@ -52,7 +52,7 @@ Route::prefix('collage')->name('collages.')->controller(CollageController::class
 });
 
 
-Route::prefix('posts')->name('post.')->controller(PostController::class)->group(function () {
+Route::prefix('posts')->name('posts.')->controller(PostController::class)->group(function () {
     Route::get('/', 'index')->name('index');
     Route::get('/create', 'create')->name('create');
     Route::post('/store', 'store')->name('store');
